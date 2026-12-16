@@ -14,7 +14,7 @@
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-16T01:53:26.344Z_
+_Generated: 2026-12-16T16:40:42.726Z_
 
 ### Ajutor Bucătar
 
