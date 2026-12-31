@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, CALEA GRIVITEI, NR.143 |
 | Website | [https://continentalhotels.ro](https://continentalhotels.ro) |
 | Careers | [https://www.jobs-continentalhotels.ro](https://www.jobs-continentalhotels.ro) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-30T13:39:10.807Z_
+_Generated: 2026-12-31T13:52:44.650Z_
 
 ### Ajutor Bucătar
 
